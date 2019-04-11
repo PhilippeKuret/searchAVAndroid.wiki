@@ -1,7 +1,7 @@
 Welcome to the searchAVAndroid. Philippe Kuret 491 extra feature.
 
 Why was this story/feature not going to be done?
-Mobile support for the project was never requested. 
+Mobile support was not in the scope of the project. 
 
 The project could really benefit from having a mobile application as it would allow users (journalist) to quickly upload their videos right after their interview and have the first video on social medias. 
 
