@@ -18,5 +18,7 @@ To run the project:
 2. Create an android emulator
 3. Run the Android application
 
+Demo video:
+
 Philippe Kuret
 27392680
