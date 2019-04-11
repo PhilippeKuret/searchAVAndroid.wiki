@@ -33,4 +33,4 @@ To run the project:
 
 Demo video:
 
-Philippe Kuret 27392680
+Philippe Kuret
