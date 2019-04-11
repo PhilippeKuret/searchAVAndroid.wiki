@@ -11,7 +11,9 @@ Features that can be included :
 3. Edit transcription
 4. Request revision to transcription
 
-As this is a 1 credit course, I have decided to only do 2 and 3. This can allow the journalist to see and then edit the files on the go (for example while travelling) after having uploaded multiple videos.
+As this is a 1 credit course, I have decided to only do 2 and 3. Also, login was not implemented (as it would go out of bound of the 1 credit course) and therefore a hard coded email was used for one of the api calls.
+
+This current version can allow the journalist to see and then edit the files on the go (for example while travelling) after having uploaded multiple videos.
 
 To run the project:
 1. Run the server locally with visual studio
