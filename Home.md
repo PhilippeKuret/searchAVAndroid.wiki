@@ -1,0 +1,17 @@
+Welcome to the searchAVAndroid. Philippe Kuret 491 extra feature.
+
+Why was this story/feature not going to be done?
+Mobile support for the project was never requested. 
+
+The project could really benefit from having a mobile application as it would allow users (journalist) to quickly upload their videos right after their interview and have the first video on social medias. 
+
+Features that can be included : 
+1. Uploading
+2. Viewing uploaded files
+3. Edit transcription
+4. Request revision to transcription
+
+As this is a 1 credit course, I have decided to only do 2 and 3. This can allow the journalist to see and then edit the files on the go (for example while travelling) after having uploaded multiple videos.
+
+Philippe Kuret
+27392680
