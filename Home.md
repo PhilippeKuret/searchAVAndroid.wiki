@@ -13,5 +13,10 @@ Features that can be included :
 
 As this is a 1 credit course, I have decided to only do 2 and 3. This can allow the journalist to see and then edit the files on the go (for example while travelling) after having uploaded multiple videos.
 
+To run the project:
+1. Run the server locally with visual studio
+2. Create an android emulator
+3. Run the Android application
+
 Philippe Kuret
 27392680
